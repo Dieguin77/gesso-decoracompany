@@ -13,8 +13,10 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Gesso Decoracompany | Acabamentos de Alto Padrão">
     <meta property="og:description" content="Especialistas em Drywall e Gesso 3D em Teixeira de Freitas e região.">
-    <meta property="og:image" content="img/videos/logo.png">
-    <meta property="og:url" content="https://www.gessodecoracompany.com.br">
+    <meta property="og:image" content="https://dieguin77.github.io/gesso-decoracompany/img/capa.jpg">
+    <meta property="og:url" content="https://dieguin77.github.io/gesso-decoracompany/">
+    <link rel="canonical" href="https://dieguin77.github.io/gesso-decoracompany/">
+    <link rel="icon" type="image/png" href="img/favicon.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com"> 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,7 +44,6 @@
             transition: transform 0.3s ease;
         }
         .whatsapp-float:hover { transform: scale(1.1); }
-        .whatsapp-float img { width: 35px; height: 35px; }
         
         /* Prevenção de CLS (Cumulative Layout Shift) na galeria */
         .midia-item { min-height: 200px; background: #f0f0f0; border-radius: 8px; }
@@ -53,8 +54,8 @@
       "@context": "https://schema.org",
       "@type": "HomeAndConstructionBusiness",
       "name": "Gesso Decoracompany",
-      "image": "img/videos/logo.png",
-      "url": "https://www.gessodecoracompany.com.br",
+      "image": "https://dieguin77.github.io/gesso-decoracompany/img/videos/logo.png",
+      "url": "https://dieguin77.github.io/gesso-decoracompany/",
       "telephone": "+5573998561422",
       "address": {
         "@type": "PostalAddress",
@@ -69,8 +70,8 @@
 </head>
 <body>
 
-    <a href="https://wa.me/5573998561422" class="whatsapp-float" target="_blank" aria-label="Falar no WhatsApp">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="Ícone WhatsApp">
+    <a href="https://wa.me/5573998561422" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+        <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true" fill="currentColor"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.5L3 29l6.7-1.7c1.9 1 4.1 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.7c-2 0-3.9-.5-5.6-1.5l-.4-.2-4 1 1.1-3.9-.3-.4a10.6 10.6 0 0 1-1.6-5.7C5.2 10.1 10.1 5.2 16 5.2S26.8 10.1 26.8 16 21.9 26.7 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.6h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 2.1.9 3 1 4 .8.6-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg>
     </a>
 
     <header>
@@ -83,7 +84,11 @@
                 </div>
             </div>
             
-            <div class="nav-links">
+            <button type="button" class="menu-botao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="nav-links" id="menu">
                 <a href="#home">Início</a>
                 <a href="#servicos">Serviços</a>
                 <a href="#galeria">Projetos</a>
@@ -97,7 +102,7 @@
             <div class="hero-content">
                 <h1>Transforme seu Ambiente<br>com Sofisticação</h1>
                 <p>Especialistas em Drywall, Gesso 3D e Acabamentos de Alto Padrão em Teixeira de Freitas e região.</p>
-                <a href="https://wa.me/5573998561422" target="_blank" class="cta-button">
+                <a href="https://wa.me/5573998561422" target="_blank" rel="noopener" class="cta-button">
                     Solicitar Orçamento Grátis
                 </a>
             </div>
@@ -143,7 +148,7 @@
     
     <div class="galeria-grid">
         <div class="midia-item">
-            <video controls preload="metadata" loading="lazy">
+            <video controls playsinline preload="metadata">
                 <source src="img/videos/img (1).mp4" type="video/mp4">
                 Seu navegador não suporta vídeo.
             </video>
@@ -151,7 +156,7 @@
         </div>
 
         <div class="midia-item">
-            <video controls preload="metadata" loading="lazy">
+            <video controls playsinline preload="metadata">
                 <source src="img/videos/img (2).mp4" type="video/mp4">
                 Seu navegador não suporta vídeo.
             </video>
@@ -159,7 +164,7 @@
         </div>
 
         <div class="midia-item">
-            <video controls preload="metadata" loading="lazy">
+            <video controls playsinline preload="metadata">
                 <source src="img/videos/img (3).mp4" type="video/mp4">
                 Seu navegador não suporta vídeo.
             </video>
@@ -167,7 +172,7 @@
         </div>
 
         <div class="midia-item">
-            <video controls preload="metadata" loading="lazy">
+            <video controls playsinline preload="metadata">
                 <source src="img/videos/img (4).mp4" type="video/mp4">
                 Seu navegador não suporta vídeo.
             </video>
@@ -177,11 +182,11 @@
 
     <div class="divisor-secao">Galeria de Fotos</div>
     <div class="galeria-grid" id="galeria-fotos"></div>
-</section></section>
+</section>
     </main>
 
-    <div id="meuModal" class="modal" aria-hidden="true">
-        <span class="fechar">&times;</span>
+    <div id="meuModal" class="modal" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+        <button type="button" class="fechar" aria-label="Fechar foto">&times;</button>
         <img class="modal-conteudo" id="imgExpandida" alt="Imagem ampliada">
         <div id="legenda"></div>
     </div>
@@ -196,14 +201,14 @@
                 <p>📞 <a href="tel:73998561422">(73) 99856-1422</a></p>
             </address>
             
-            <a href="https://wa.me/5573998561422" target="_blank" class="btn-whatsapp-footer">
+            <a href="https://wa.me/5573998561422" target="_blank" rel="noopener" class="btn-whatsapp-footer">
                 Falar no WhatsApp Agora
             </a>
         </div>
         
         <div class="copyright">
             <p>&copy; 2026 Gesso Decoracompany. Todos os direitos reservados.</p>
-            <p style="margin-top: 5px; opacity: 0.5; font-size: 0.7rem;">Desenvolvido por <a href="https://diegodev.dev.br" target="_blank" class="link-dev">Diego Batista</a></p>
+            <p style="margin-top: 5px; opacity: 0.5; font-size: 0.7rem;">Desenvolvido por <a href="https://diegodev.dev.br" target="_blank" rel="noopener" class="link-dev">Diego Batista</a></p>
         </div>
     </footer>
 
@@ -218,6 +223,8 @@
 
         // Carregamento dinâmico otimizado
         for (let i = 1; i <= totalFotos; i++) {
+            // Fora: 11 tinha marca d'água de outra empresa, 17 é imagem 3D (não é foto de obra), 43 repete a 42.
+            if (i === 11 || i === 17 || i === 43) continue;
             const divItem = document.createElement('div');
             divItem.className = 'midia-item';
 
@@ -227,12 +234,13 @@
             img.loading = "lazy";
             img.className = 'img-galeria';
 
-            img.onclick = function(){
-                modal.style.display = "block";
-                modal.setAttribute('aria-hidden', 'false');
-                modalImg.src = this.src;
-                captionText.innerHTML = this.alt;
-            }
+            // A foto também abre pelo teclado.
+            img.tabIndex = 0;
+            img.setAttribute('role', 'button');
+            img.onclick = () => abrirModal(img);
+            img.onkeydown = (e) => {
+                if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrirModal(img); }
+            };
             
             img.onerror = function() {
                 divItem.remove(); 
@@ -245,10 +253,45 @@
         span.onclick = () => fecharModal();
         modal.onclick = (e) => { if (e.target === modal) fecharModal(); }
 
+        let fotoAberta = null;
+
+        function abrirModal(img) {
+            fotoAberta = img;
+            modal.style.display = "block";
+            modalImg.src = img.src;
+            modalImg.alt = img.alt;
+            captionText.textContent = img.alt;
+            span.focus();
+        }
+
         function fecharModal() {
             modal.style.display = "none";
-            modal.setAttribute('aria-hidden', 'true');
+            if (fotoAberta) fotoAberta.focus({ preventScroll: true });
+            fotoAberta = null;
         }
+
+        document.addEventListener('keydown', (e) => {
+            if (!fotoAberta) return;
+            if (e.key === 'Escape') fecharModal();
+            if (e.key === 'Tab') { e.preventDefault(); span.focus(); } // o único controle é o de fechar
+        });
+
+        // Menu do celular
+        const botaoMenu = document.querySelector('.menu-botao');
+        const menu = document.getElementById('menu');
+
+        function abrirMenu(abrir) {
+            menu.classList.toggle('aberto', abrir);
+            botaoMenu.setAttribute('aria-expanded', String(abrir));
+            botaoMenu.setAttribute('aria-label', abrir ? 'Fechar menu' : 'Abrir menu');
+        }
+
+        botaoMenu.addEventListener('click', () => abrirMenu(!menu.classList.contains('aberto')));
+        menu.addEventListener('click', (e) => { if (e.target.closest('a')) abrirMenu(false); });
+        document.addEventListener('click', (e) => { if (!e.target.closest('header')) abrirMenu(false); });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && menu.classList.contains('aberto')) { abrirMenu(false); botaoMenu.focus(); }
+        });
 
         // Smooth Scroll
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {

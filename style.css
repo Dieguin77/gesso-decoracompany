@@ -135,17 +135,16 @@
 
         /* --- 3. HERO SECTION (Impacto) --- */
         .hero {
-            height: 100vh;
-            background: linear-gradient(135deg, rgba(0,20,50,0.9), rgba(0,74,173,0.7)), url(https://i.pinimg.com/736x/e2/71/c3/e271c3d5e91204c5645ef4dafc2f6be5.jpg);
+            min-height: 100vh;
+            background: linear-gradient(135deg, rgba(0,20,50,0.9), rgba(0,74,173,0.7)), url(img/capa.jpg);
             background-size: cover;
             background-position: center;
-            background-attachment: fixed;
             display: flex;
             align-items: center;
             justify-content: center;
             text-align: center;
             color: var(--branco);
-            padding: 0 20px;
+            padding: 110px 20px 60px;
             margin-top: 0;
         }
 
@@ -236,20 +235,6 @@
             z-index: 1;
         }
 
-        .card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 4px;
-            height: 100%;
-            background: var(--azul-brand);
-            opacity: 0.5;
-            transition: 0.3s;
-        }
-
-        .card:hover::before { opacity: 1; width: 6px; }
-
         /* --- 5. GALERIA --- */
         .galeria-bg { background-color: var(--branco); }
 
@@ -310,15 +295,6 @@
             font-size: 0.9rem;
         }
         
-        .divisor-secao::before, .divisor-secao::after {
-            content: "";
-            height: 1px;
-            width: 50px;
-            background: var(--azul-brand);
-            margin: 0 15px;
-            opacity: 0.5;
-        }
-
         /* --- 6. FOOTER --- */
         footer {
             background-color: var(--azul-escuro);
@@ -403,8 +379,19 @@
         /* --- RESPONSIVO --- */
         @media (max-width: 768px) {
             .hero-content h1 { font-size: 2.2rem; }
-            .nav-links { display: none; }
-            .navbar { justify-content: center; }
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 80px;
+                left: 0;
+                right: 0;
+                flex-direction: column;
+                gap: 18px;
+                padding: 22px 5% 28px;
+                background: var(--branco);
+                box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+            }
+            .nav-links.aberto { display: flex; }
             .section-padding { padding: 4rem 5%; }
         }
 
@@ -443,6 +430,8 @@
             position: absolute;
             top: 20px;
             right: 35px;
+            background: none;
+            border: 0;
             color: #f1f1f1;
             font-size: 40px;
             font-weight: bold;
@@ -471,4 +460,34 @@
         @media only screen and (max-width: 700px){
             .modal-conteudo { width: 100%; }
         }
-    
+
+        /* Botão do menu, só no celular */
+        .menu-botao {
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            gap: 5px;
+            width: 44px;
+            height: 44px;
+            padding: 10px;
+            background: none;
+            border: 0;
+            cursor: pointer;
+        }
+        .menu-botao span { display: block; height: 2px; background: var(--azul-escuro); }
+
+        @media (max-width: 768px) {
+            .menu-botao { display: flex; }
+            .navbar { justify-content: space-between; }
+        }
+
+        .img-galeria:focus-visible, .fechar:focus-visible, .menu-botao:focus-visible {
+            outline: 3px solid var(--vermelho-brand);
+            outline-offset: 2px;
+        }
+
+        /* O quadro da foto corta o que passa da borda: o contorno vai para dentro */
+        .img-galeria:focus-visible { outline-offset: -3px; }
+
+        /* O cabeçalho é fixo: o título da seção não pode parar atrás dele */
+        section[id] { scroll-margin-top: 80px; }
