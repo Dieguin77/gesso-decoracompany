@@ -8,7 +8,7 @@ Site institucional para empresa especializada em Drywall, Gesso 3D, Sancas e For
 
 - HTML5
 - CSS3
-- GitHub Pages (domínio próprio)
+- GitHub Pages
 
 ---
 
@@ -22,7 +22,7 @@ Site institucional para empresa especializada em Drywall, Gesso 3D, Sancas e For
 
 ## Projeto Online
 
-https://gessodecoracompany.com.br
+https://dieguin77.github.io/gesso-decoracompany/
 
 ---
 
