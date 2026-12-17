@@ -235,20 +235,6 @@
             z-index: 1;
         }
 
-        .card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 4px;
-            height: 100%;
-            background: var(--azul-brand);
-            opacity: 0.5;
-            transition: 0.3s;
-        }
-
-        .card:hover::before { opacity: 1; width: 6px; }
-
         /* --- 5. GALERIA --- */
         .galeria-bg { background-color: var(--branco); }
 
@@ -499,3 +485,9 @@
             outline: 3px solid var(--vermelho-brand);
             outline-offset: 2px;
         }
+
+        /* O quadro da foto corta o que passa da borda: o contorno vai para dentro */
+        .img-galeria:focus-visible { outline-offset: -3px; }
+
+        /* O cabeçalho é fixo: o título da seção não pode parar atrás dele */
+        section[id] { scroll-margin-top: 80px; }

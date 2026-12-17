@@ -223,7 +223,8 @@
 
         // Carregamento dinâmico otimizado
         for (let i = 1; i <= totalFotos; i++) {
-            if (i === 11) continue; // era uma foto com a marca d'água de outra empresa
+            // Fora: 11 tinha marca d'água de outra empresa, 17 é imagem 3D (não é foto de obra), 43 repete a 42.
+            if (i === 11 || i === 17 || i === 43) continue;
             const divItem = document.createElement('div');
             divItem.className = 'midia-item';
 
@@ -287,6 +288,10 @@
 
         botaoMenu.addEventListener('click', () => abrirMenu(!menu.classList.contains('aberto')));
         menu.addEventListener('click', (e) => { if (e.target.closest('a')) abrirMenu(false); });
+        document.addEventListener('click', (e) => { if (!e.target.closest('header')) abrirMenu(false); });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && menu.classList.contains('aberto')) { abrirMenu(false); botaoMenu.focus(); }
+        });
 
         // Smooth Scroll
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
